@@ -2,7 +2,7 @@
 
 Project-Based Learning (PBL) web application exploring priority-based hospital queue management to replace manual paper tokens and strict first-come-first-serve waiting lines.
 
-> **Attribution note:** This is an academic PBL prototype. Code across `app.py`, `routes/`, `services/`, and `models/` includes team work and assisted prototyping. All requirements documentation lives in [docs/srs.md](docs/srs.md).
+> **Scope note:** This is an academic PBL prototype. All requirements documentation lives in [docs/srs.md](docs/srs.md).
 
 ## Problem and Goal
 
